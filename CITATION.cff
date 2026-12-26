@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, you must cite the paper below."
+title: "SWAT ET partitioning"
+authors:
+  - family-names: Wang
+    given-names: Kunyang
+preferred-citation:
+  type: article
+  title: "Effects of forest growth in different vegetation communities on forest catchment water balance"
+  authors:
+    - family-names: Wang
+      given-names: Kunyang
+    - family-names: Onodera
+      given-names: Shin-ichi
+    - family-names: Saito
+      given-names: Mitsuyo
+    - family-names: Shimizu
+      given-names: Yuta
+    - family-names: Iwata
+      given-names: Toru
+  journal: "Science of the Total Environment"
+  volume: 809
+  start: 151159
+  year: 2022
+  doi: "10.1016/j.scitotenv.2021.151159"
